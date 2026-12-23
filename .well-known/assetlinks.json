@@ -4,7 +4,10 @@
     "target": {
       "namespace": "android_app",
       "package_name": "kr.classradar.app",
-      "sha256_cert_fingerprints": ["0B:87:E5:CD:E6:21:75:47:0D:92:E5:C5:45:E3:DD:B5:43:D3:96:FC:68:1F:D1:0D:63:7A:C8:C8:E4:FB:6C:B4"]
+      "sha256_cert_fingerprints": ["0B:87:E5:CD:E6:21:75:47:0D:92:E5:C5:45:E3:DD:B5:43:D3:96:FC:68:1F:D1:0D:63:7A:C8:C8:E4:FB:6C:B4",
+        "FF:AF:46:37:57:0D:67:B6:64:2D:95:87:64:0A:9E:A6:E4:E6:AB:CB:61:B5:E3:E9:32:63:2C:B2:14:17:40:B3",
+        "C1:CC:45:88:48:92:27:81:B6:C7:EB:77:64:3A:68:22:3F:43:16:F0:5A:DE:D1:16:77:DA:62:B2:E6:58:06:F8",
+        "56:FB:66:A5:67:66:4B:CD:CA:B5:03:C8:EF:90:26:DE:DF:6C:47:7C:45:76:20:CF:93:4A:2E:3E:02:23:39:0A"]
     }
   }
 ]
